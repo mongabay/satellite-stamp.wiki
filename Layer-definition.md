@@ -1,5 +1,3 @@
-# Layer definition
-
 ---
 
 **⚠️ This documentation is a work in progress.** Please do not use it as a reference as of now.
@@ -26,7 +24,7 @@ If you want to add, edit or remove data layers from the app, you need to underst
 
 This page contains everything you need to make conscious changes. If you're looking for a step-by-step guide on how to add, edit or remove layers, check this [page]().
 
-## Overview
+# Overview
 
 The layers, as well as their groups and presets are all located in one place: [`components/map/constants.js`](https://github.com/mongabay/satellite-stamp/blob/master/components/map/constants.js).
 
@@ -45,7 +43,7 @@ The contextual layers and the basemaps are shaped differently from the data laye
 
 Both of those objects reference layers, so it is important they are updated at the same time you update the rest of the file.
 
-## General definition of the data layers
+# General definition of the data layers
 
 The data layers are defined by the `DATA_LAYERS` object.
 
@@ -59,7 +57,7 @@ Here's a breakdown of the top-level _mandatory_ properties:
 - `config`: configuration of the layer for the [Mapbox GL](https://docs.mapbox.com/mapbox-gl-js/overview/) library (custom definition based on Mapbox')
 - `legend`: how the legend is displayed
 
-### `attributions` property
+## `attributions` property
 
 Some layers require attributions to be shown when displayed on the screen. This property let you define which ones are.
 
@@ -69,11 +67,11 @@ For example, if the value is `['rw', 'planet']`, the layer will show the attribu
 
 When setting a layer's attributions, you need to make sure they exist in the `ATTRIBUTIONS` object. If they don't, the app will most likely crash.
 
-### `config` property
+## `config` property
 
 TODO
 
-### `legend` property
+## `legend` property
 
 The legend property is mandatory and is an object. They are 4 different types of legend: `'basic'`, `'gradient'`, `'choropleth'` and `'group'`. Depending on the type of legend, its definition changes, though the top level properties stay the same.
 
