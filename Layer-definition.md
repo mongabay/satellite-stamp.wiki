@@ -5,7 +5,6 @@
 TODO:
 - Add the URL to the link of the introduction
 
-- Document the attributions
 - Document the presets
 - Add the step-by-step guide on how to add and remove layers
 - Add the documentation on how to upload layers to Mapbox (and link it to the step-by-step guide)
