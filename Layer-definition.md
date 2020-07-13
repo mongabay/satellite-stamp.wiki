@@ -3,10 +3,6 @@
 **⚠️ This documentation is a work in progress.** Please do not use it as a reference as of now.
 
 TODO:
-- Add the URL to the link of the introduction
-
-- Add the step-by-step guide on how to add and remove layers
-- Add the documentation on how to upload layers to Mapbox (and link it to the step-by-step guide)
 - Update the wiki homepage
 - Update the README file to link to the wiki
 
@@ -14,7 +10,7 @@ TODO:
 
 If you want to add, edit or remove data layers from the app, you need to understand their structure and how each of their properties shapes them.
 
-This page contains everything you need to make conscious changes. If you're looking for a step-by-step guide on how to add, edit or remove layers, check this [page]().
+This page contains everything you need to make conscious changes. If you're looking for a step-by-step guide on how to add, edit or remove layers, check this [page](https://github.com/mongabay/satellite-stamp/wiki/Add,-edit-or-remove-layers).
 
 # Table of content
 
