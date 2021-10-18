@@ -201,9 +201,11 @@ Below are the specifics of each legend type:
 
   A `'basic'` legend is a legend where each of the elements of the layer are coded by one color only. This is the case of the “Primary forests” layer, for example.
 
-  For this legend, `type` must be set to `'basic'`, and `items` must be an array of objects with the following two properties: `color`, the hexadecimal color of the item, and `value`, the name of the category it represents.
+  For this legend, `type` must be set to `'basic'`, and `items` must be an array of objects (or a function returning an array of objects) with the following two properties: `color`, the hexadecimal color of the item, and `value`, the name of the category it represents. If `items` is defined as a function, it will receive the date the user selected on the timeline as unique parameter.
 
-  For example, here is the legend's definition of the “Primary forests” layer:
+  There is another optional property, `alignment`, that can be defined to modify the appearance of the items. Its values can be `'vertical'` (default), `'horizontal'`, or `'columns'`. This last value is used for the layer “Tree cover loss (cumulative)”.
+
+  As an example, here is the legend's definition of the “Primary forests” layer:
   ```js
   {
     type: 'basic',
