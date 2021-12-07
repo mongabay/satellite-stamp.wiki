@@ -4,7 +4,6 @@ This page contains everything you need to make conscious changes. If you're look
 
 # Table of content
 
-- [Table of content](#table-of-content)
 - [Overview](#overview)
 - [General definition of the data layers](#general-definition-of-the-data-layers)
   - [`attributions` property](#attributions-property)
