@@ -193,6 +193,10 @@ The legend property is mandatory and is an object. They are 4 different types of
 The top level properties of the object are:
 - `type`: one of the 4 types defined previously
 - `items`: an array of legend items
+- `alignment` (optional): layout of the items, only available for the `'basic'` legend
+  - `'vertical'` (default): the items are displayed vertically (on top of each other)
+  - `'horizontal'`: the items are displayed horizontally (all on the same line)
+  - `'columns'`: the items are split between two columns
 
 Below are the specifics of each legend type:
 <details>
